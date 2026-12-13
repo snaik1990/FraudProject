@@ -1,0 +1,13 @@
+# Exclude datasets
+Data/
+*.csv
+*.json
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
